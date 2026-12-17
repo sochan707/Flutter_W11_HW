@@ -26,6 +26,11 @@ class _GroceryScreenState extends State<GroceryScreen> {
 
     // TODO Part 3 : get the created grocery,
     //   add it using the grocery service and refresh the screen
+    if(newGrocery != null){
+      setState(() {
+        widget.groceryService.addGrocery(newGrocery);
+      });
+    } 
   }
 
   // TODO Part 4 : create onRemoveGrocery(Grocery grocery)
