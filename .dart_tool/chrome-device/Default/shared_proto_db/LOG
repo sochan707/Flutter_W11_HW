@@ -1,4 +1,7 @@
-2026/12/17-08:54:26.106 1c7804 Reusing MANIFEST /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.nhWUdg/flutter_tools_chrome_device.1NZvVW/Default/shared_proto_db/MANIFEST-000001
-2026/12/17-08:54:26.106 1c7804 Recovering log #4
-2026/12/17-08:54:26.107 1c7804 Reusing old log /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.nhWUdg/flutter_tools_chrome_device.1NZvVW/Default/shared_proto_db/000004.log 
-2026/12/17-08:54:26.109 1c7804 Delete type=0 #3
+2026/12/17-09:34:50.424 1d3f5f Reusing MANIFEST /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.sez9YR/flutter_tools_chrome_device.r24NNt/Default/shared_proto_db/MANIFEST-000001
+2026/12/17-09:34:50.425 1d3f5f Recovering log #4
+2026/12/17-09:34:50.426 1d3f5f Reusing old log /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.sez9YR/flutter_tools_chrome_device.r24NNt/Default/shared_proto_db/000004.log 
+2026/12/17-09:34:50.428 1d3f5f Delete type=0 #3
+2026/12/17-09:35:09.145 1d3f4d Level-0 table #8: started
+2026/12/17-09:35:09.151 1d3f4d Level-0 table #8: 129491 bytes OK
+2026/12/17-09:35:09.154 1d3f4d Delete type=0 #4
