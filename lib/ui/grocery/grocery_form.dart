@@ -1,4 +1,7 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:grocery_project/models/grocery.dart';
 
 class GroceryForm extends StatefulWidget {
   const GroceryForm({super.key});
@@ -10,21 +13,25 @@ class GroceryForm extends StatefulWidget {
 class _GroceryFormState extends State<GroceryForm> {
   String itenName = "";
   int quantity = 0;
+  GroceryCategory category = GroceryCategory.fruit;
 
   bool get showMessage => itenName.isNotEmpty;
   bool get isValueValid => itenName.length >= 5 && itenName.contains("ronan");
 
+  bool showQuantityMessage = false;
+  bool get isQuantityValid => quantity >= 5 && quantity <= 10;
+
   String get messageText => isValueValid ? "Valid" : "5 chars min and should contain ronan";
-  // String get quantityWarning {
-  //   if(quantity)
-  // }
+  String get quantityWarning => isQuantityValid ? "Valid" : "Quantity must be between 5-10";
 
   Color get messageColor => isValueValid ? Colors.green : Colors.red;
+  Color get quantityColor => isQuantityValid? Colors.green : Colors.red;
 
   // TODO Task 2.1 : add the quantity state + its validation (between 5 and 10)
-  void addQuantity(int newQuantity){
+  void addQuantity(String newQuantity){
     setState(() {
-      quantity = newQuantity;
+      quantity = int.tryParse(newQuantity) ?? 0;
+      showQuantityMessage = newQuantity.isNotEmpty;
     });
   }
 
@@ -67,10 +74,39 @@ class _GroceryFormState extends State<GroceryForm> {
           // TODO Task 2.1 : add the quantity TextField (digits only) + its message
           TextField(
             decoration: InputDecoration(label: Text("Quantity")),
-            onChanged: (value) => addQuantity(int.tryParse(value) ?? 0),
+            onChanged: addQuantity,
+            inputFormatters: [FilteringTextInputFormatter.digitsOnly],
           ),
+          if (showQuantityMessage) Text(quantityWarning, style:  TextStyle(color: quantityColor)),
 
           // TODO Task 2.2 : add the category DropdownButton
+          DropdownButton<GroceryCategory>(
+            value: category,
+            items: [
+              for(int i = 0; i < GroceryCategory.values.length; i++)
+                DropdownMenuItem(
+                  value: GroceryCategory.values[i],
+                  child:  Row(
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.all(10),
+                        child: SizedBox.square(
+                          dimension: 20,
+                          child: ColoredBox(color: GroceryCategory.values[i].color),
+                        ),
+                      ),
+
+                      Text(GroceryCategory.values[i].name),
+                    ],
+                  )
+                )
+            ],
+            onChanged: (value) {
+              setState(() {
+                category = value!;
+              });
+            },
+          ),
 
           Spacer(),
           Row(

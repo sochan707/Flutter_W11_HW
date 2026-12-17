@@ -1,2 +1,3 @@
-2026/12/10-16:11:25.008 54b372 Creating DB /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.qgHYVO/flutter_tools_chrome_device.sF42bz/Default/shared_proto_db/metadata since it was missing.
-2026/12/10-16:11:25.017 54b372 Reusing MANIFEST /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.qgHYVO/flutter_tools_chrome_device.sF42bz/Default/shared_proto_db/metadata/MANIFEST-000001
+2026/12/17-06:29:51.860 174dce Reusing MANIFEST /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.pDNl4a/flutter_tools_chrome_device.aJUD1C/Default/shared_proto_db/metadata/MANIFEST-000001
+2026/12/17-06:29:51.860 174dce Recovering log #3
+2026/12/17-06:29:51.860 174dce Reusing old log /private/var/folders/sm/s9ltg6kd1dg11ygzvwr8zhh80000gn/T/flutter_tools.pDNl4a/flutter_tools_chrome_device.aJUD1C/Default/shared_proto_db/metadata/000003.log 

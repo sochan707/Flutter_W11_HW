@@ -27,9 +27,8 @@ class GroceryTile extends StatelessWidget {
           ],
         ),
 
-        trailing: Text("${grocery.quantity}"),
-
         // TODO Task 1.2 : display the grocery quantity
+        trailing: Text("${grocery.quantity}"),
       ),
     );
   }
