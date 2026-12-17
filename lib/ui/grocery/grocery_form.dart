@@ -2,6 +2,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:grocery_project/models/grocery.dart';
+import 'package:grocery_project/ui/grocery/grocery_screen.dart';
+import '../../service/grocery_service.dart';
 
 class GroceryForm extends StatefulWidget {
   const GroceryForm({super.key});
@@ -42,7 +44,9 @@ class _GroceryFormState extends State<GroceryForm> {
   void onCreate() {
     // TODO Task 2.4 :
     //  1 - Create a grocery with the name, quantity and category
+    Grocery newGrocery = Grocery(name: itenName, quantity: quantity, category: category);
     //  2 - Send it back to the GroceryScreen and close the form
+    Navigator.pop<Grocery>(context, newGrocery);
   }
 
   void onCancel() {

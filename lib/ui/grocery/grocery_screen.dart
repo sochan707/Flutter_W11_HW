@@ -16,9 +16,9 @@ class GroceryScreen extends StatefulWidget {
 }
 
 class _GroceryScreenState extends State<GroceryScreen> {
-  void onCreateGrocery() {
+  void onCreateGrocery() async {
     // TODO Task 1.3 : open the GroceryForm in a modal bottom sheet
-    showModalBottomSheet(
+    Grocery? newGrocery = await showModalBottomSheet<Grocery>(
       context: context, 
       builder: (content) => GroceryForm(),
       isScrollControlled: true,
@@ -35,6 +35,7 @@ class _GroceryScreenState extends State<GroceryScreen> {
     Widget content = const Center(child: Text('No items added yet.'));
 
     List<Grocery> allGrocery = widget.groceryService.groceries;
+
     if (allGrocery.isNotEmpty) {
       content = ListView.builder(
         itemCount: widget.groceryService.groceries.length,
